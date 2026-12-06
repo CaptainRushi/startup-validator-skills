@@ -14,12 +14,14 @@ npx skills add CaptainRushi/startup-validator-skills
 
 | To install | Command |
 | --- | --- |
-| All ten skills for every agent supported by the installer in this project | `npx skills add CaptainRushi/startup-validator-skills --all` |
+| All ten skills with automatic project-wide agent selection | `npx skills add CaptainRushi/startup-validator-skills --all` |
 | All ten across projects, with interactive agent selection | `npx skills add CaptainRushi/startup-validator-skills -g` |
 | One skill for Codex and Claude Code in this project | `npx skills add CaptainRushi/startup-validator-skills --skill idea-validator --agent codex claude-code -y` |
 | See the available skills first | `npx skills add CaptainRushi/startup-validator-skills --list` |
 
 The pack uses the open Agent Skills format. The CLI supports Codex, Claude Code, Cursor, OpenCode, Gemini CLI, GitHub Copilot, and other Agent Skills clients. A skill-compatible client needs shell and network access for live research. [Agent Skills specification](https://agentskills.io/specification) · [Supported clients](https://github.com/vercel-labs/skills)
+
+Project-wide installation uses the shared skills directory for compatible clients and may skip an agent whose project directory does not exist yet. Select that agent explicitly with `--agent <agent-id>` to install to it.
 
 ### Set up live research
 
@@ -73,7 +75,7 @@ git clone https://github.com/CaptainRushi/startup-validator-skills.git
 npx skills add ./startup-validator-skills
 ```
 
-On macOS, Linux, or Git Bash, you can also run `./startup-validator-skills/install.sh` from that project. It uses the same Skills CLI and accepts its flags.
+On macOS, Linux, or Git Bash, you can also run `./startup-validator-skills/install.sh` from that project. It uses the same Skills CLI and accepts its flags. For an Agent Skills client outside the installer's list, copy the entire desired skill folder into the client's documented skills directory, including its `references/` folder.
 
 - Check installed skills with `npx skills list`. Add `-g` for user-level installs.
 - Update the pack in the current project with `npx skills update --source CaptainRushi/startup-validator-skills -p`. Use `-g` for user-level installs.
