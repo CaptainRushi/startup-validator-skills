@@ -1,36 +1,30 @@
 ---
 name: idea-validator
-description: Validate a startup or SaaS idea with live competitor, buyer-pain, and demand evidence. Use for idea validation, market saturation checks, or an evidence-backed viability score.
+description: >-
+  Decide whether a startup idea warrants a proof test by checking buyer pain, alternatives, real demand, and execution constraints. Use for startup idea validation, opportunity research, or early go/no-go.
+  Do not use for implementing a feature or brainstorming without a validation decision.
 license: MIT
-compatibility: Requires shell access, internet access, and Agent Reach 1.6 or later for live research.
+compatibility: Requires project write access and an authorized internet search or shell with Agent Reach for live research.
 metadata:
   author: CaptainRushi
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # Idea Validator
 
-Read [the evidence protocol](references/evidence-protocol.md) before using Agent Reach. Research the user's idea and write `01-idea-validation.md` and `evidence/idea-validator-raw.json` in its validation directory.
+Read the [evidence protocol](references/evidence-protocol.md) and [report template](references/report-template.md). Write `01-idea-validation.md` and `evidence/idea-validator-raw.json` under the validation directory. Read available founder artifacts and distinguish their status.
 
-## Research
+## Investigate the opportunity
 
-1. Search Web and GitHub for the problem, current workflow, commercial solutions, bundled features, and open-source substitutes. Read the primary sources. Record audience, workflow overlap, and dated traction signals where verifiable.
-2. Search Reddit, X, YouTube, or other relevant public communities for explicit pain, workarounds, buying behavior, and objections. Read the full relevant thread or transcript around each candidate quote. Capture both confirming and contradicting evidence.
-3. Require five verified alternatives or three distinct documented searches that returned no relevant alternatives. A failed or vague search does not qualify. Require five brief, exact excerpts from independent buyer voices showing pain, apathy, or rejection. If either gate fails, cap confidence at 50% and mark the verdict **INSUFFICIENT EVIDENCE**. Empty searches describe search coverage and cannot prove a market is empty.
+1. Frame the buyer and payer, last occurrence of the problem, existing workflow, and the narrow first market. State what causes the buyer to act now. Make the initial thesis and the strongest competing explanation testable.
+2. Look for distinct recent buyer episodes from independent sources or founder artifacts. Capture what happened last time, frequency, workarounds, time or spend, and the outcome. Seek a case where the problem was tolerated, solved cheaply, or failed to prompt switching. Quote only text you can verify. A seller's claims cannot establish buyer pain.
+3. Verify the closest direct alternatives, substitute workflows, and the status quo. Compare the proposed outcome, access, price or effort, and cost of switching. Test the putative advantage against the strongest option for the actual use case. State when suggested gaps are outside the comparator's documented scope.
+4. Test economic and distribution plausibility. Separate observed paid behavior for this concept from spending on alternatives and from proposed pricing. If credible inputs exist, size the first reachable market bottom-up as eligible buyers × relevant event rate × reachable share over a stated period. Show ranges and sources for each input. Use throughput, inspections, installations, or matching capacity when those bind first. Leave the number open if inputs cannot support it.
+5. Score pain and urgency, differentiation, willingness to pay, reachability, and feasibility up to 20 points each. Use 0 for direct evidence of a severe weakness, 10 for a mixed position, and 20 for strong defensible position backed by evidence; show ranges under the shared protocol. The score guides the decision and never overrides an unknown or fatal gate.
 
-## Score and report
+## Recommend the next commitment
 
-Award 0–20 points per dimension: verified pain intensity, room for differentiation, willingness to pay, defensibility, and distribution access. Use 0 for evidence showing a weak dimension, 10 for mixed evidence, and 20 for strong evidence. Explain intermediate scores. Mark unsupported dimensions unscored and show the possible total range. Apply a verdict only if the range fits entirely inside one threshold band and both gates pass.
-
-- 75–100: **STRONG SIGNAL — PROCEED TO ICP & OFFER**.
-- 50–74: **WEAK WEDGE — PIVOT REQUIRED**.
-- 0–49: **KILL — HIGH FAILURE RISK**.
-
-Use these report sections:
-
-1. Executive Verdict & Score
-2. Does This Already Exist? Include the alternative, type, URL, evidence of traction, and observed overlap.
-3. Strong Points (Evidence-Backed)
-4. Weak Points & Failure Modes
-5. Verbatim Voice of the Market. Group short cited quotes into demand and skepticism.
-6. Channels Audited & Data Gaps
+- **PROCEED TO TEST** when a repeatable problem, plausible buyer and route to reach them, and a distinct testable offer are supported. Use a paid or costly commitment where practical.
+- **PIVOT THE THESIS** when material evidence undermines the current version and identifies a narrower buyer, workflow, or offer worth testing.
+- **STOP THIS VERSION** only when strong negative evidence or a verified non-remediable constraint rules out this version.
+- **INSUFFICIENT EVIDENCE** when the key question remains open. Name the missing fact, the best counterevidence, and the cheapest way to resolve the decision.

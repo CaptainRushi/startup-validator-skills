@@ -1,0 +1,209 @@
+{
+  "schema_version": 2,
+  "skill": "idea-validator",
+  "runs": [
+    {
+      "retrieved_at": "2026-12-06T14:21:29Z",
+      "commands": [
+        {
+          "tool": "web search",
+          "args": [
+            "Brooklyn NYC bicycle pickup and drop off repair service same-day official Brooklyn bike repair mobile pickup current"
+          ],
+          "outcome": "candidate operators; scope and offers checked on original pages"
+        },
+        {
+          "tool": "web search",
+          "args": [
+            "NYC bicycle repair pickup delivery shop tune up New York official pricing bicycle habitat service"
+          ],
+          "outcome": "official pricing candidates"
+        },
+        {
+          "tool": "web search",
+          "args": [
+            "NYC DOT cycling in the city 2025 cycling indicators bicycle counts New York official rides bicycle trips"
+          ],
+          "outcome": "official ridership context"
+        },
+        {
+          "tool": "web search",
+          "args": [
+            "site:reddit.com/r/NYCbike brooklyn bike repair turnaround week same day flat fix bike shop NYC local repair"
+          ],
+          "outcome": "candidate firsthand discussion opened"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "version"
+          ],
+          "outcome": "ok"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "doctor"
+          ],
+          "outcome": "ok"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "channels"
+          ],
+          "outcome": "ok"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://www.bikeplant.net/"
+          ],
+          "outcome": "verified Bike Plant text via jina"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://www.nyc.gov/html/dot/html/bicyclists/bikestats.shtml"
+          ],
+          "outcome": "retrieved NYC DOT page via jina"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://brooklynbikery.com/services.html"
+          ],
+          "outcome": "retrieved service page; price row verified with public web reader"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://www.reddit.com/r/NYCbike/comments/1umszh1/recs_for_a_repair_shop_w_fast_turnaround_time/"
+          ],
+          "outcome": "ok but no usable discussion body; original discussion opened with public web reader"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://verrazanobikeshop.com/about"
+          ],
+          "outcome": "ok but fetched unrelated page; result excluded"
+        },
+        {
+          "tool": "agent-reach",
+          "args": [
+            "read",
+            "https://www.ridebrooklynny.com/articles/bedford-wheel-house-pg322.htm"
+          ],
+          "outcome": "retrieved repair pickup offer outside the proposed launch market; excluded from comparisons"
+        },
+        {
+          "tool": "public web reader",
+          "args": [
+            "open",
+            "https://www.trekbikes.com/us/en_US/retail/cobble_hill/"
+          ],
+          "outcome": "original text verified"
+        },
+        {
+          "tool": "public web reader",
+          "args": [
+            "open",
+            "https://brooklynbikery.com/services.html"
+          ],
+          "outcome": "original text verified"
+        },
+        {
+          "tool": "public web reader",
+          "args": [
+            "open",
+            "https://www.reddit.com/r/NYCbike/comments/1umszh1/recs_for_a_repair_shop_w_fast_turnaround_time/"
+          ],
+          "outcome": "original text verified"
+        }
+      ],
+      "sources": [
+        {
+          "id": "idea-validator-01",
+          "url": "https://www.trekbikes.com/us/en_US/retail/cobble_hill/",
+          "channel": "web",
+          "backend": "web-reader",
+          "kind": "vendor service page",
+          "scope": "Cobble Hill service location. Published transport option and turnaround are separate statements.",
+          "excerpt": "Service and repair pick up and drop off\nfast, 24-hour turnaround on most service jobs"
+        },
+        {
+          "id": "idea-validator-02",
+          "url": "https://brooklynbikery.com/services.html",
+          "channel": "web",
+          "backend": "web-reader",
+          "kind": "vendor price list",
+          "scope": "Brooklyn drop-off shop. USD. Parts and timing for the advertised flat repair are not specified in the excerpt.",
+          "excerpt": "Flat tire repair$25"
+        },
+        {
+          "id": "idea-validator-03",
+          "url": "https://www.bikeplant.net/",
+          "channel": "web",
+          "backend": "jina",
+          "kind": "vendor service page",
+          "scope": "Bedford-Stuyvesant. In-person assessment and operator guidance, without a guarantee.",
+          "excerpt": "The first step is always bringing it to the shop for an assessment.\nfor better chances of same-day service, arrive closer to 11am."
+        },
+        {
+          "id": "idea-validator-04",
+          "url": "https://www.reddit.com/r/NYCbike/comments/1umszh1/recs_for_a_repair_shop_w_fast_turnaround_time/",
+          "channel": "reddit",
+          "backend": "web-reader",
+          "kind": "first-person public account",
+          "scope": "One rider in NYC. Different scope from a standard flat. The reply reports a same-day outcome.",
+          "excerpt": "ended up going to Waterfront since it was closer and they were able to do same-day!",
+          "published_at": "2026-07-03"
+        },
+        {
+          "id": "idea-validator-05",
+          "url": "https://www.nyc.gov/html/dot/html/bicyclists/bikestats.shtml",
+          "channel": "web",
+          "backend": "jina",
+          "kind": "primary government data",
+          "scope": "NYC citywide cycling context. The source table does not measure repair incidence, bookings, or service-radius demand.",
+          "excerpt": "On a typical day, there are over 620,000 cycling trips made in New York City"
+        }
+      ],
+      "gaps": [
+        {
+          "claim": "Same-day repair and pickup coverage in the pilot radius",
+          "reason": "No verified combined time, service-area, and fee for the specific Trek pickup repair. One other candidate URL returned unrelated content.",
+          "next_check": "Check current booking terms for the exact route and standard flat."
+        },
+        {
+          "claim": "Price acceptance and frequency of flats in the intended segment",
+          "reason": "No founder sales or qualified offer observations; available anecdote describes a different job.",
+          "next_check": "Measure paid bookings among recruited riders with an active eligible flat."
+        },
+        {
+          "claim": "Positive contribution under route and labor limits",
+          "reason": "No measured mechanic, travel, return, cancellation or rework data.",
+          "next_check": "Time the route and capture variable costs by accepted and completed job."
+        },
+        {
+          "claim": "Brooklyn pickup coverage from Bedford Wheel House",
+          "reason": "The retrieved offer was for the Bedford Wheel House location, not the proposed market.",
+          "next_check": "Use operator service areas and actual origin addresses when comparing pickup coverage."
+        }
+      ],
+      "scorecard": [
+        {"dimension": "Pain and urgency", "weight": 20, "low": 0, "high": 20, "coverage": "limited", "evidence_ids": ["idea-validator-04"]},
+        {"dimension": "Differentiation", "weight": 20, "low": 0, "high": 10, "coverage": "limited", "evidence_ids": ["idea-validator-01"]},
+        {"dimension": "Willingness to pay", "weight": 20, "low": 0, "high": 20, "coverage": "unverified", "evidence_ids": []},
+        {"dimension": "Reachability", "weight": 20, "low": 0, "high": 20, "coverage": "unverified", "evidence_ids": []},
+        {"dimension": "Feasibility", "weight": 20, "low": 0, "high": 20, "coverage": "unverified", "evidence_ids": []}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "skill": "decision-maker",
+  "runs": [
+    {
+      "retrieved_at": "2026-12-07T03:59:15Z",
+      "commands": [
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "00-brief.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "01-idea-validation.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "02-icp.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "03-competitors.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "04-offer.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "05-pricing.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "06-cash-flow.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "07-launch-plan-90d.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "08-content-engine.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "09-cold-outreach.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "cash-flow-results.json"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        }
+      ],
+      "sources": [],
+      "gaps": [
+        {
+          "claim": "Paid commitment",
+          "reason": "Only published alternatives and public anecdotes exist.",
+          "next_check": "Run the proposed $49 controlled-scope pilot."
+        },
+        {
+          "claim": "Sustainable contribution and delivery",
+          "reason": "Inputs are illustrative. No time, route or refunds measured.",
+          "next_check": "Collect actual cost and timestamps on accepted and completed jobs."
+        },
+        {
+          "claim": "Reachable channel",
+          "reason": "No partner has given permission or produced eligible leads.",
+          "next_check": "Confirm an opt-in channel and log qualified response."
+        }
+      ],
+      "scorecard": [
+        {
+          "dimension": "Urgency and demand",
+          "weight": 25,
+          "low": 0,
+          "high": 25,
+          "coverage": "limited",
+          "evidence_ids": [
+            "idea-validator-04",
+            "ideal-customer-finder-01"
+          ]
+        },
+        {
+          "dimension": "Differentiation",
+          "weight": 20,
+          "low": 0,
+          "high": 10,
+          "coverage": "limited",
+          "evidence_ids": [
+            "idea-validator-01"
+          ]
+        },
+        {
+          "dimension": "Buyer clarity and distribution",
+          "weight": 20,
+          "low": 0,
+          "high": 20,
+          "coverage": "limited",
+          "evidence_ids": [
+            "launch-plan-90d-01",
+            "ideal-customer-finder-01"
+          ]
+        },
+        {
+          "dimension": "Pricing and unit economics",
+          "weight": 20,
+          "low": 0,
+          "high": 20,
+          "coverage": "unverified",
+          "evidence_ids": []
+        },
+        {
+          "dimension": "Execution",
+          "weight": 15,
+          "low": 0,
+          "high": 15,
+          "coverage": "unverified",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ]
+}

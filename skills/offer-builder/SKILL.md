@@ -1,28 +1,20 @@
 ---
 name: offer-builder
-description: Design a testable startup offer from verified buyer pains and competitor gaps. Use for MVP scope, positioning, first value, risk reversal, or landing-page copy.
+description: >-
+  Turn a verified buyer problem into a narrow pilot offer, proof plan, positioning, and MVP boundary. Use for offer design, promise testing, or deciding what to ship and cut.
+  Do not use for building application features or editing copy when the buyer offer is already set.
 license: MIT
-compatibility: Requires shell access, internet access, and Agent Reach 1.6 or later for live research.
+compatibility: Requires project write access and an authorized internet search or shell with Agent Reach for live research.
 metadata:
   author: CaptainRushi
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # Offer Builder
 
-Read [the evidence protocol](references/evidence-protocol.md). Use `01-idea-validation.md`, `02-icp.md`, and `03-competitors.md` where available. Write `04-offer.md` and `evidence/offer-builder-raw.json`.
+Read the [evidence protocol](references/evidence-protocol.md) and [report template](references/report-template.md). Use reports `01-idea-validation.md`, `02-icp.md`, and `03-competitors.md` when available. Write `04-offer.md` and `evidence/offer-builder-raw.json`.
 
-## Build the offer
-
-1. If the prior evidence is missing or stale, read three relevant alternative landing pages and five independent buyer discussions where available. Mark unsupported pains and positioning as hypotheses to test.
-2. Select one buyer, one costly workflow, and one outcome. Use buyer vocabulary for the promise. Tie the differentiator to verified shortcomings in current options.
-3. Identify the shortest path to first useful value, the onboarding steps to remove, and up to three deliverables that directly address the pain. Specify what to cut.
-4. Choose proof the founder can deliver, such as a sample output or pilot. Label proposed time savings, guarantees, and other performance claims as assumptions until supported.
-
-## Report
-
-1. One-Line Positioning Statement
-2. Before vs. After Offer Comparison. Cover the current workaround, a relevant alternative, and the proposed offer.
-3. MVP Scope. List what to ship and cut.
-4. Risk Reversal & Proof Mechanism
-5. Landing-Page Hero Copy. Include a headline, subheadline, three proof-oriented bullets, and a CTA.
+1. Set a single buyer, high-friction workflow, buying trigger, baseline, and meaningful outcome. Verify the strongest incumbent's promise, objections, and any existing proof or workaround. If running standalone, do this research directly and label the buyer or outcome uncertain where evidence is weak.
+2. Design a pilot offer a founder can fulfill within real capacity. Specify included work, excluded work, delivery window, buyer effort, acceptance criteria, price or commitment to test, and refund/rework boundary where relevant. For hardware, define a demonstrated spec or accepted prototype. For marketplaces, secure both sides for the same transaction. For local services, specify radius and appointment capacity.
+3. Map each feature or delivery step to a verified obstacle or unresolved pilot assumption. Prefer manual delivery, concierge or paid discovery when they test demand at lower cost. Define what the current alternative is good enough at, and give a plain sales answer for the strongest objection.
+4. Separate proven claims from promises. Label unsupported outcome language as a target or hypothesis. Write a short buyer-facing offer, then a test that measures a costly action such as a paid pilot, deposit, booked site visit, or sharing operational data with consent. Distinguish the purchaser, participant, and decision-maker.

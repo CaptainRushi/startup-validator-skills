@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "skill": "cash-flow-check",
+  "runs": [
+    {
+      "retrieved_at": "2026-12-07T03:59:15Z",
+      "commands": [
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "04-offer.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "05-pricing.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "cash-flow-input.json"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "python",
+          "args": [
+            "skills/cash-flow-check/scripts/cashflow.py",
+            "examples/brooklyn-bike-repair/cash-flow-input.json",
+            "--output",
+            "examples/brooklyn-bike-repair/cash-flow-results.json"
+          ],
+          "outcome": "calculated 36 rows and scenario cash summaries"
+        }
+      ],
+      "sources": [],
+      "gaps": [
+        {
+          "claim": "Actual cash needs and route contribution",
+          "reason": "All operating assumptions are illustrative. Starting cash and actual collection timing are unknown.",
+          "next_check": "Record fees, costs, labor and cash dates for the first four completed jobs."
+        }
+      ]
+    }
+  ]
+}

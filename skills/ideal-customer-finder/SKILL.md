@@ -1,28 +1,20 @@
 ---
 name: ideal-customer-finder
-description: Find and rank ideal customer profiles from public buyer conversations, jobs, and workarounds. Use for ICP discovery, buyer segmentation, or choosing a reachable beachhead.
+description: >-
+  Find the first reachable buyer segment and buying trigger using recent workflow evidence. Use for customer discovery, ICP, payer or buyer mapping, and recruiting interviews.
+  Do not use for writing fictitious personas, recruiting staff, or querying a contact database.
 license: MIT
-compatibility: Requires shell access, internet access, and Agent Reach 1.6 or later for live research.
+compatibility: Requires project write access and an authorized internet search or shell with Agent Reach for live research.
 metadata:
   author: CaptainRushi
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # Ideal Customer Finder
 
-Read [the evidence protocol](references/evidence-protocol.md). Use `01-idea-validation.md` when available. In a standalone run, use the user's idea to identify the workflow and search for its practitioners directly. Write `02-icp.md` and `evidence/icp-raw.json`.
+Read the [evidence protocol](references/evidence-protocol.md) and [report template](references/report-template.md). Use `01-idea-validation.md` when available. Write `02-icp.md` and `evidence/icp-raw.json`.
 
-## Find and rank segments
-
-1. Search Reddit, YouTube, and X for people discussing the workflow, adjacent tools, and repeated workarounds. Verify relevant content at its source. Look for role, team size, current stack, urgency, and trigger events.
-2. Use public job descriptions, professional posts, and niche forums to corroborate who owns the problem, makes purchase decisions, and can be reached. Separate the user, champion, and buyer where the evidence supports those roles.
-3. Compare up to three supported segments. Score urgency, budget authority, and reachability from 1–5. Label missing dimensions unscored. Choose one primary segment when its lead is supported, or state what evidence is needed to choose. Describe an anti-ICP only where the evidence supports its exclusion.
-
-## Report
-
-1. Primary Beachhead ICP. Include role, buyer, organization context, stack, budget authority, and trigger.
-2. Candidate Segment Comparison. Show scores, gaps, and sources.
-3. Voice of Customer Dictionary. Use short, exact excerpts and links.
-4. Current Broken Workarounds
-5. Verified Communities and Channels. Explain why the audience is there.
-6. Anti-ICP
+1. Define candidates by the same observable job and trigger, with meaningful differences in urgency, buying route, or access. Separate user, champion, payer, and approver where relevant. For a marketplace, screen both sides and specify which side constrains early matches. For a local service, include the area, catchment and service constraints.
+2. Seek original buyer episodes, current procurement artifacts or job descriptions, official community/event pages, and decision records. Record the last action, volume and frequency if known, workaround, budget owner, switching condition, and who can veto. Verify recruitment channels are live, allow the proposed approach, and contain the relevant buyers. Job posts reveal responsibility and may indicate investment in a workflow, but do not prove a product budget.
+3. Compare up to three evidenced segments on observed pain, ability to buy, switching friction, and reachability. Use a 0–2 score per factor only where evidence is comparable (0 unfavorable, 1 mixed, 2 favorable). Record unknowns and explain how they could alter rank. Break ties by the cheapest ethical way to get a meaningful commitment. Record why the runners-up and near misses are unsuitable now.
+4. Specify an observable qualification rule, disqualifier, and decision-maker. If the lead is tentative, name the provisional segment and the differentiating question. Provide a short nondirective interview guide: ask about the last time, what they tried, the actual time or spend, who approved it, and why they kept or rejected the alternative. Ask to observe the workflow only with consent.

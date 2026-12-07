@@ -1,28 +1,20 @@
 ---
 name: pricing-strategist
-description: Design and test pricing, value metrics, and tiers from current vendor prices and buyer willingness to pay. Use for SaaS pricing, packaging, or price sensitivity research.
+description: >-
+  Recommend pricing and packaging experiments using comparable terms, buyer payment evidence, and unit cost floors. Use for pricing models, value metrics, offers, or willingness to pay.
+  Do not use for implementing billing, configuring Stripe, or coding a pricing page.
 license: MIT
-compatibility: Requires shell access, internet access, and Agent Reach 1.6 or later for live research.
+compatibility: Requires project write access and an authorized internet search or shell with Agent Reach for live research.
 metadata:
   author: CaptainRushi
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # Pricing Strategist
 
-Read [the evidence protocol](references/evidence-protocol.md). Use `02-icp.md`, `03-competitors.md`, and `04-offer.md` if available. For standalone use, derive the buyer and product scope from the idea and mark any missing inputs. Write `05-pricing.md` and `evidence/pricing-raw.json`.
+Read the [evidence protocol](references/evidence-protocol.md) and [report template](references/report-template.md). Use `02-icp.md`, `03-competitors.md`, and `04-offer.md` where available. Write `05-pricing.md` and `evidence/pricing-raw.json`.
 
-## Research and design
-
-1. Read four to six relevant official pricing pages where available. Capture observation date, currency, plan, billing period, unit, inclusions, limits, and contract or regional caveats. Keep annual and monthly commitments distinct. Mark quote-only prices as undisclosed.
-2. Read public buyer discussions on what teams already pay, alternatives they considered, and the limits they object to. Distinguish actual spend, stated willingness to pay, and inferred interest.
-3. Recommend a measurable value metric and a billing model. Explain buyer predictability and the relationship between usage and cost. Propose up to three tiers with allowances, upgrade triggers, and any overage rules.
-4. Label each proposed price as a hypothesis. Design a small test with a price range, buyer segment, offer, behavior to measure, and a pass/fail threshold.
-
-## Report
-
-1. Verified Competitor Pricing. Include comparable units and direct pricing URLs.
-2. Buyer Price Sensitivity & Willingness to Pay
-3. Recommended Value Metric, Billing Model & Tiers
-4. Pricing Risks and Unknowns
-5. First Pricing Experiment
+1. Verify official pricing or public purchase records and compare the package the target would buy. Show region, local currency, taxes, included quantities, one-time fees, minimum commitments, billing period and price date. Normalize with one common buyer scenario, keeping the original terms visible. Keep quote-only as undisclosed. Use the most relevant current substitutes over a long table of loosely related providers.
+2. Rank willingness-to-pay evidence by observed spend or actual proposal response, costly action, stated budget, and passive intent. Mark the entity and denominator (accounts, orders, or jobs) and whether payment was to a competitor or for this offer. Use procurement records, repeat purchase, or a paid prototype as appropriate to the model.
+3. Compare a small number of models and choose the one that matches how value is realized. For services compare fixed scope, call-out, or per-job where suitable. For a marketplace separate buyer price, seller payout, GMV, fee, and subsidy. For hardware distinguish installed price and recurring support. Compute a price floor from sourced variable costs and an explicit contribution or margin target. For a purely proportional cost rate `r` plus other variable costs `C` per unit and target contribution margin `m`, the price floor is `C / (1 - r - m)` only when the denominator is positive. State overhead, tax, and timing separately. Leave the floor unresolved when critical cost inputs are missing.
+4. Propose one starting offer and up to two meaningful variants only if volume permits. State the tradeoff customers face and the cost risk. Design a test that measures acceptance among qualified offers seen, paid conversion or another stage-appropriate agreement, and margin or refund guardrails. Low-volume tests show directional results. Avoid treating hypothetical survey responses or uncontrolled price comparisons as causal.

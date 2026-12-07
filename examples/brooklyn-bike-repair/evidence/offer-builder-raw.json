@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "skill": "offer-builder",
+  "runs": [
+    {
+      "retrieved_at": "2026-12-07T03:59:15Z",
+      "commands": [
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "01-idea-validation.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "02-icp.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        },
+        {
+          "tool": "workspace",
+          "args": [
+            "read",
+            "03-competitors.md"
+          ],
+          "outcome": "reused evidence linked to existing audit records"
+        }
+      ],
+      "sources": [],
+      "gaps": [
+        {
+          "claim": "Same-day promise",
+          "reason": "Mechanic capacity and return travel are modeled only.",
+          "next_check": "Time the route twice and confirm refund procedure before quoting a deadline."
+        }
+      ]
+    }
+  ]
+}

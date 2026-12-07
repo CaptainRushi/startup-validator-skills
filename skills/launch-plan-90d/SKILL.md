@@ -1,28 +1,20 @@
 ---
 name: launch-plan-90d
-description: Build a 90-day startup launch plan with buyer proof, a narrow MVP, and measurable acquisition gates. Use for launch sequencing, design partners, channel research, or a go-to-market roadmap.
+description: >-
+  Build a 90-day launch plan with evidence-based gates, capacity, and a trackable funnel. Use for GTM planning, pilots, distribution, or deciding when to expand.
+  Do not use for making a software release, deploying code, or publishing an announcement.
 license: MIT
-compatibility: Requires shell access, internet access, and Agent Reach 1.6 or later for live research.
+compatibility: Requires project write access and an authorized internet search or shell with Agent Reach for live research.
 metadata:
   author: CaptainRushi
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # 90-Day Launch Plan
 
-Read [the evidence protocol](references/evidence-protocol.md). Use stages 01–06 where available. For standalone use, start with the buyer, problem, current stage, team capacity, and constraints supplied by the user. Write `07-launch-plan-90d.md` and `evidence/launch-plan-raw.json`.
+Read the [evidence protocol](references/evidence-protocol.md) and [report template](references/report-template.md). Use stages 01–06 when available. Write `07-launch-plan-90d.md` and `evidence/launch-plan-raw.json`.
 
-## Research and plan
-
-1. Verify target communities, rules, audience fit, and recent activity. Read launch examples and distinguish observed outcomes from self-reported results. Mark reach, signups, and revenue separately.
-2. Days 1–30 establish proof before heavy coding. Use interviews, a landing page, and a manual or concierge pilot. As starting targets, propose 20 discovery conversations and three paid commitments where appropriate. Track letters of intent separately from payments.
-3. Days 31–60 ship the narrowest MVP. Define activation, recruit design partners, and set a retention or repeat-use target. Use the MVP scope from the offer report where available.
-4. Days 61–90 test repeatable acquisition. Pick channels with verified buyer access, a conversion target, an effort budget, and a revenue or pipeline milestone.
-5. For each phase, define measurable pass, pivot, and stop conditions. Calibrate the gates to capacity and sales cycle. If a gate fails, specify a corrective experiment before progressing.
-
-## Report
-
-1. 90-Day Goal & Day 30, 60, and 90 Gates
-2. Week-by-Week Execution Plan. Cover weeks 1–12 and the closeout on days 85–90. Include an owner, deliverable, channel, and metric.
-3. Verified Distribution Channels & Promotion Rules
-4. Biggest Execution Bottlenecks and responses
+1. Identify the next decision, constraints, buyer, and bottleneck. Check candidate channels for actual buyer activity, access requirements, promotion rules, and visible proof. Compare one primary channel and one fallback against cost, expected qualified reach, time to signal, and operational capacity. Label external campaign results as examples. Use local partner recruitment, RFQs, demos, or market-side seeding when digital acquisition is a poor fit.
+2. Weeks 1–4 test the riskiest assumption with direct buyer evidence or a manual pilot. Weeks 5–8 deliver the smallest valuable scope and instrument activation, completion, quality, and margin. Weeks 9–13 test reach and repeatability within the delivery limit. Explicitly constrain expansion until phase gates pass. For long sales or hardware cycles, use funded procurement, test acceptance, or other leading commitments with a link to the downstream outcome.
+3. For each phase name the owner or role, effort and spend limit, dependencies, measurable deliverable, numerator, denominator and observation window, and pass/pivot/stop outcomes. Separate activity such as sends or impressions from qualified progression, paid conversion, and retention. Build a capacity-constrained funnel with labeled assumptions and record first-touch or offer codes as attribution proxies, not causal proof.
+4. Make the first seven days executable from the report. Include accountability, baseline recording, and when to update the decision. Keep paid spend, publication, and external contact for approval and execution by the user.

@@ -1,0 +1,102 @@
+{
+  "currency": "USD",
+  "unit_model": "volume",
+  "scenarios": {
+    "downside": {
+      "starting_cash": null,
+      "defaults": {
+        "units": 6,
+        "unit_price": 49,
+        "unit_cost": 45,
+        "refunds": 0,
+        "collections": "same-month",
+        "fulfillment_cash": "same-month",
+        "fixed_cash": 120,
+        "acquisition_cash": 20,
+        "capex_cash": 0,
+        "other_cash": 0,
+        "capacity": 18
+      },
+      "months": [
+        {
+          "capex_cash": 60
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "base": {
+      "starting_cash": null,
+      "defaults": {
+        "units": 12,
+        "unit_price": 49,
+        "unit_cost": 37,
+        "refunds": 0,
+        "collections": "same-month",
+        "fulfillment_cash": "same-month",
+        "fixed_cash": 120,
+        "acquisition_cash": 20,
+        "capex_cash": 0,
+        "other_cash": 0,
+        "capacity": 18
+      },
+      "months": [
+        {
+          "capex_cash": 60
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "upside": {
+      "starting_cash": null,
+      "defaults": {
+        "units": 18,
+        "unit_price": 49,
+        "unit_cost": 33,
+        "refunds": 0,
+        "collections": "same-month",
+        "fulfillment_cash": "same-month",
+        "fixed_cash": 120,
+        "acquisition_cash": 20,
+        "capex_cash": 0,
+        "other_cash": 0,
+        "capacity": 18
+      },
+      "months": [
+        {
+          "capex_cash": 60
+        },
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  }
+}
